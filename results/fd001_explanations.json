@@ -1,0 +1,1702 @@
+{
+  "1": {
+    "predicted_flights_left": 117.2,
+    "top_reasons": [
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -2.3
+      },
+      {
+        "sensor": "sensor_3",
+        "effect_flights": -1.3
+      },
+      {
+        "sensor": "sensor_15",
+        "effect_flights": -0.1
+      }
+    ]
+  },
+  "2": {
+    "predicted_flights_left": 125.0,
+    "top_reasons": [
+      {
+        "sensor": "sensor_15",
+        "effect_flights": 0.6
+      },
+      {
+        "sensor": "sensor_21",
+        "effect_flights": 1.0
+      },
+      {
+        "sensor": "sensor_20",
+        "effect_flights": 1.0
+      }
+    ]
+  },
+  "3": {
+    "predicted_flights_left": 48.3,
+    "top_reasons": [
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -6.6
+      },
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -6.4
+      },
+      {
+        "sensor": "sensor_12",
+        "effect_flights": -5.7
+      }
+    ]
+  },
+  "4": {
+    "predicted_flights_left": 84.5,
+    "top_reasons": [
+      {
+        "sensor": "sensor_4",
+        "effect_flights": -2.7
+      },
+      {
+        "sensor": "sensor_21",
+        "effect_flights": -2.4
+      },
+      {
+        "sensor": "sensor_2",
+        "effect_flights": -2.4
+      }
+    ]
+  },
+  "5": {
+    "predicted_flights_left": 104.4,
+    "top_reasons": [
+      {
+        "sensor": "sensor_12",
+        "effect_flights": -5.5
+      },
+      {
+        "sensor": "sensor_17",
+        "effect_flights": -3.5
+      },
+      {
+        "sensor": "sensor_15",
+        "effect_flights": -2.5
+      }
+    ]
+  },
+  "6": {
+    "predicted_flights_left": 112.2,
+    "top_reasons": [
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -3.0
+      },
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -1.3
+      },
+      {
+        "sensor": "sensor_21",
+        "effect_flights": -0.3
+      }
+    ]
+  },
+  "7": {
+    "predicted_flights_left": 105.9,
+    "top_reasons": [
+      {
+        "sensor": "sensor_21",
+        "effect_flights": -3.6
+      },
+      {
+        "sensor": "sensor_17",
+        "effect_flights": -2.1
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": -0.4
+      }
+    ]
+  },
+  "8": {
+    "predicted_flights_left": 93.4,
+    "top_reasons": [
+      {
+        "sensor": "sensor_15",
+        "effect_flights": -4.2
+      },
+      {
+        "sensor": "sensor_12",
+        "effect_flights": -3.7
+      },
+      {
+        "sensor": "sensor_20",
+        "effect_flights": -3.6
+      }
+    ]
+  },
+  "9": {
+    "predicted_flights_left": 122.5,
+    "top_reasons": [
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -1.3
+      },
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -1.2
+      },
+      {
+        "sensor": "sensor_17",
+        "effect_flights": 0.9
+      }
+    ]
+  },
+  "10": {
+    "predicted_flights_left": 89.8,
+    "top_reasons": [
+      {
+        "sensor": "sensor_12",
+        "effect_flights": -1.7
+      },
+      {
+        "sensor": "sensor_3",
+        "effect_flights": -1.1
+      },
+      {
+        "sensor": "sensor_17",
+        "effect_flights": -0.7
+      }
+    ]
+  },
+  "11": {
+    "predicted_flights_left": 89.8,
+    "top_reasons": [
+      {
+        "sensor": "sensor_4",
+        "effect_flights": -5.0
+      },
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -4.9
+      },
+      {
+        "sensor": "sensor_20",
+        "effect_flights": -3.2
+      }
+    ]
+  },
+  "12": {
+    "predicted_flights_left": 106.3,
+    "top_reasons": [
+      {
+        "sensor": "sensor_14",
+        "effect_flights": -3.5
+      },
+      {
+        "sensor": "sensor_20",
+        "effect_flights": -3.2
+      },
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -0.3
+      }
+    ]
+  },
+  "13": {
+    "predicted_flights_left": 82.6,
+    "top_reasons": [
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -7.9
+      },
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -3.2
+      },
+      {
+        "sensor": "sensor_17",
+        "effect_flights": -1.6
+      }
+    ]
+  },
+  "14": {
+    "predicted_flights_left": 118.4,
+    "top_reasons": [
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -2.7
+      },
+      {
+        "sensor": "sensor_4",
+        "effect_flights": -2.1
+      },
+      {
+        "sensor": "sensor_17",
+        "effect_flights": -1.2
+      }
+    ]
+  },
+  "15": {
+    "predicted_flights_left": 104.7,
+    "top_reasons": [
+      {
+        "sensor": "sensor_21",
+        "effect_flights": -1.5
+      },
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -1.2
+      },
+      {
+        "sensor": "sensor_3",
+        "effect_flights": -1.1
+      }
+    ]
+  },
+  "16": {
+    "predicted_flights_left": 102.4,
+    "top_reasons": [
+      {
+        "sensor": "sensor_12",
+        "effect_flights": -1.9
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": -1.8
+      },
+      {
+        "sensor": "sensor_3",
+        "effect_flights": -1.2
+      }
+    ]
+  },
+  "17": {
+    "predicted_flights_left": 52.8,
+    "top_reasons": [
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -11.3
+      },
+      {
+        "sensor": "sensor_4",
+        "effect_flights": -7.7
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": -6.1
+      }
+    ]
+  },
+  "18": {
+    "predicted_flights_left": 31.0,
+    "top_reasons": [
+      {
+        "sensor": "sensor_12",
+        "effect_flights": -9.8
+      },
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -8.8
+      },
+      {
+        "sensor": "sensor_20",
+        "effect_flights": -8.7
+      }
+    ]
+  },
+  "19": {
+    "predicted_flights_left": 99.9,
+    "top_reasons": [
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -3.8
+      },
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -1.9
+      },
+      {
+        "sensor": "sensor_15",
+        "effect_flights": -1.8
+      }
+    ]
+  },
+  "20": {
+    "predicted_flights_left": 16.1,
+    "top_reasons": [
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -11.7
+      },
+      {
+        "sensor": "sensor_2",
+        "effect_flights": -10.0
+      },
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -8.8
+      }
+    ]
+  },
+  "21": {
+    "predicted_flights_left": 80.2,
+    "top_reasons": [
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -15.0
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": -9.6
+      },
+      {
+        "sensor": "sensor_3",
+        "effect_flights": -1.3
+      }
+    ]
+  },
+  "22": {
+    "predicted_flights_left": 125.0,
+    "top_reasons": [
+      {
+        "sensor": "sensor_3",
+        "effect_flights": 0.4
+      },
+      {
+        "sensor": "sensor_20",
+        "effect_flights": 1.1
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": 1.5
+      }
+    ]
+  },
+  "23": {
+    "predicted_flights_left": 121.7,
+    "top_reasons": [
+      {
+        "sensor": "sensor_3",
+        "effect_flights": -0.0
+      },
+      {
+        "sensor": "sensor_12",
+        "effect_flights": 1.0
+      },
+      {
+        "sensor": "sensor_9",
+        "effect_flights": 1.0
+      }
+    ]
+  },
+  "24": {
+    "predicted_flights_left": 21.3,
+    "top_reasons": [
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -21.8
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": -10.1
+      },
+      {
+        "sensor": "sensor_2",
+        "effect_flights": -5.8
+      }
+    ]
+  },
+  "25": {
+    "predicted_flights_left": 109.5,
+    "top_reasons": [
+      {
+        "sensor": "sensor_21",
+        "effect_flights": -2.5
+      },
+      {
+        "sensor": "sensor_2",
+        "effect_flights": -2.2
+      },
+      {
+        "sensor": "sensor_3",
+        "effect_flights": -1.4
+      }
+    ]
+  },
+  "26": {
+    "predicted_flights_left": 115.7,
+    "top_reasons": [
+      {
+        "sensor": "sensor_14",
+        "effect_flights": -2.1
+      },
+      {
+        "sensor": "sensor_3",
+        "effect_flights": -0.7
+      },
+      {
+        "sensor": "sensor_9",
+        "effect_flights": 0.5
+      }
+    ]
+  },
+  "27": {
+    "predicted_flights_left": 90.3,
+    "top_reasons": [
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -3.7
+      },
+      {
+        "sensor": "sensor_12",
+        "effect_flights": -1.9
+      },
+      {
+        "sensor": "sensor_15",
+        "effect_flights": -1.6
+      }
+    ]
+  },
+  "28": {
+    "predicted_flights_left": 106.8,
+    "top_reasons": [
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -2.7
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": -1.2
+      },
+      {
+        "sensor": "sensor_15",
+        "effect_flights": -0.9
+      }
+    ]
+  },
+  "29": {
+    "predicted_flights_left": 101.7,
+    "top_reasons": [
+      {
+        "sensor": "sensor_12",
+        "effect_flights": -5.1
+      },
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -3.9
+      },
+      {
+        "sensor": "sensor_17",
+        "effect_flights": -3.6
+      }
+    ]
+  },
+  "30": {
+    "predicted_flights_left": 108.2,
+    "top_reasons": [
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -1.6
+      },
+      {
+        "sensor": "sensor_21",
+        "effect_flights": -0.5
+      },
+      {
+        "sensor": "sensor_4",
+        "effect_flights": 0.3
+      }
+    ]
+  },
+  "31": {
+    "predicted_flights_left": 8.8,
+    "top_reasons": [
+      {
+        "sensor": "sensor_2",
+        "effect_flights": -10.2
+      },
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -9.3
+      },
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -8.8
+      }
+    ]
+  },
+  "32": {
+    "predicted_flights_left": 49.0,
+    "top_reasons": [
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -10.3
+      },
+      {
+        "sensor": "sensor_15",
+        "effect_flights": -6.0
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": -5.5
+      }
+    ]
+  },
+  "33": {
+    "predicted_flights_left": 110.2,
+    "top_reasons": [
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -1.8
+      },
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -1.5
+      },
+      {
+        "sensor": "sensor_17",
+        "effect_flights": -0.3
+      }
+    ]
+  },
+  "34": {
+    "predicted_flights_left": 6.3,
+    "top_reasons": [
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -14.0
+      },
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -10.9
+      },
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -10.5
+      }
+    ]
+  },
+  "35": {
+    "predicted_flights_left": 10.7,
+    "top_reasons": [
+      {
+        "sensor": "sensor_4",
+        "effect_flights": -10.3
+      },
+      {
+        "sensor": "sensor_2",
+        "effect_flights": -10.3
+      },
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -9.2
+      }
+    ]
+  },
+  "36": {
+    "predicted_flights_left": 23.4,
+    "top_reasons": [
+      {
+        "sensor": "sensor_2",
+        "effect_flights": -10.5
+      },
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -9.0
+      },
+      {
+        "sensor": "sensor_4",
+        "effect_flights": -7.7
+      }
+    ]
+  },
+  "37": {
+    "predicted_flights_left": 26.6,
+    "top_reasons": [
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -11.2
+      },
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -9.9
+      },
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -9.7
+      }
+    ]
+  },
+  "38": {
+    "predicted_flights_left": 50.6,
+    "top_reasons": [
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -10.0
+      },
+      {
+        "sensor": "sensor_2",
+        "effect_flights": -6.6
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": -6.6
+      }
+    ]
+  },
+  "39": {
+    "predicted_flights_left": 123.7,
+    "top_reasons": [
+      {
+        "sensor": "sensor_3",
+        "effect_flights": -0.9
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": 0.6
+      },
+      {
+        "sensor": "sensor_15",
+        "effect_flights": 1.0
+      }
+    ]
+  },
+  "40": {
+    "predicted_flights_left": 29.5,
+    "top_reasons": [
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -8.4
+      },
+      {
+        "sensor": "sensor_2",
+        "effect_flights": -7.2
+      },
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -6.0
+      }
+    ]
+  },
+  "41": {
+    "predicted_flights_left": 23.7,
+    "top_reasons": [
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -12.0
+      },
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -10.6
+      },
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -8.8
+      }
+    ]
+  },
+  "42": {
+    "predicted_flights_left": 8.7,
+    "top_reasons": [
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -11.6
+      },
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -9.8
+      },
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -9.5
+      }
+    ]
+  },
+  "43": {
+    "predicted_flights_left": 65.2,
+    "top_reasons": [
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -6.3
+      },
+      {
+        "sensor": "sensor_2",
+        "effect_flights": -6.3
+      },
+      {
+        "sensor": "sensor_17",
+        "effect_flights": -4.4
+      }
+    ]
+  },
+  "44": {
+    "predicted_flights_left": 106.5,
+    "top_reasons": [
+      {
+        "sensor": "sensor_21",
+        "effect_flights": -3.8
+      },
+      {
+        "sensor": "sensor_20",
+        "effect_flights": -3.1
+      },
+      {
+        "sensor": "sensor_4",
+        "effect_flights": -1.4
+      }
+    ]
+  },
+  "45": {
+    "predicted_flights_left": 85.0,
+    "top_reasons": [
+      {
+        "sensor": "sensor_20",
+        "effect_flights": -4.1
+      },
+      {
+        "sensor": "sensor_4",
+        "effect_flights": -3.2
+      },
+      {
+        "sensor": "sensor_17",
+        "effect_flights": -1.8
+      }
+    ]
+  },
+  "46": {
+    "predicted_flights_left": 41.8,
+    "top_reasons": [
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -8.5
+      },
+      {
+        "sensor": "sensor_2",
+        "effect_flights": -6.0
+      },
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -5.4
+      }
+    ]
+  },
+  "47": {
+    "predicted_flights_left": 113.7,
+    "top_reasons": [
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -1.3
+      },
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -0.5
+      },
+      {
+        "sensor": "sensor_15",
+        "effect_flights": 0.2
+      }
+    ]
+  },
+  "48": {
+    "predicted_flights_left": 105.9,
+    "top_reasons": [
+      {
+        "sensor": "sensor_21",
+        "effect_flights": -3.9
+      },
+      {
+        "sensor": "sensor_15",
+        "effect_flights": -1.7
+      },
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -1.5
+      }
+    ]
+  },
+  "49": {
+    "predicted_flights_left": 18.1,
+    "top_reasons": [
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -10.2
+      },
+      {
+        "sensor": "sensor_2",
+        "effect_flights": -8.1
+      },
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -7.8
+      }
+    ]
+  },
+  "50": {
+    "predicted_flights_left": 92.5,
+    "top_reasons": [
+      {
+        "sensor": "sensor_21",
+        "effect_flights": -4.8
+      },
+      {
+        "sensor": "sensor_15",
+        "effect_flights": -2.4
+      },
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -1.9
+      }
+    ]
+  },
+  "51": {
+    "predicted_flights_left": 106.8,
+    "top_reasons": [
+      {
+        "sensor": "sensor_15",
+        "effect_flights": -4.2
+      },
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -1.1
+      },
+      {
+        "sensor": "sensor_21",
+        "effect_flights": -0.6
+      }
+    ]
+  },
+  "52": {
+    "predicted_flights_left": 29.9,
+    "top_reasons": [
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -13.0
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": -8.3
+      },
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -6.1
+      }
+    ]
+  },
+  "53": {
+    "predicted_flights_left": 28.6,
+    "top_reasons": [
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -15.6
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": -8.2
+      },
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -5.6
+      }
+    ]
+  },
+  "54": {
+    "predicted_flights_left": 121.6,
+    "top_reasons": [
+      {
+        "sensor": "sensor_14",
+        "effect_flights": -0.4
+      },
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -0.1
+      },
+      {
+        "sensor": "sensor_3",
+        "effect_flights": 0.2
+      }
+    ]
+  },
+  "55": {
+    "predicted_flights_left": 113.7,
+    "top_reasons": [
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -1.9
+      },
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -1.5
+      },
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -0.6
+      }
+    ]
+  },
+  "56": {
+    "predicted_flights_left": 16.8,
+    "top_reasons": [
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -11.8
+      },
+      {
+        "sensor": "sensor_2",
+        "effect_flights": -10.6
+      },
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -8.6
+      }
+    ]
+  },
+  "57": {
+    "predicted_flights_left": 111.6,
+    "top_reasons": [
+      {
+        "sensor": "sensor_17",
+        "effect_flights": -3.2
+      },
+      {
+        "sensor": "sensor_4",
+        "effect_flights": -2.7
+      },
+      {
+        "sensor": "sensor_15",
+        "effect_flights": -1.5
+      }
+    ]
+  },
+  "58": {
+    "predicted_flights_left": 45.4,
+    "top_reasons": [
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -8.1
+      },
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -6.0
+      },
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -5.3
+      }
+    ]
+  },
+  "59": {
+    "predicted_flights_left": 112.0,
+    "top_reasons": [
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -1.1
+      },
+      {
+        "sensor": "sensor_12",
+        "effect_flights": -0.6
+      },
+      {
+        "sensor": "sensor_13",
+        "effect_flights": 0.4
+      }
+    ]
+  },
+  "60": {
+    "predicted_flights_left": 115.4,
+    "top_reasons": [
+      {
+        "sensor": "sensor_17",
+        "effect_flights": -1.9
+      },
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -1.6
+      },
+      {
+        "sensor": "sensor_20",
+        "effect_flights": 0.1
+      }
+    ]
+  },
+  "61": {
+    "predicted_flights_left": 18.1,
+    "top_reasons": [
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -8.2
+      },
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -7.5
+      },
+      {
+        "sensor": "sensor_12",
+        "effect_flights": -7.4
+      }
+    ]
+  },
+  "62": {
+    "predicted_flights_left": 42.0,
+    "top_reasons": [
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -9.8
+      },
+      {
+        "sensor": "sensor_17",
+        "effect_flights": -5.7
+      },
+      {
+        "sensor": "sensor_20",
+        "effect_flights": -4.3
+      }
+    ]
+  },
+  "63": {
+    "predicted_flights_left": 90.6,
+    "top_reasons": [
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -6.3
+      },
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -5.2
+      },
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -3.9
+      }
+    ]
+  },
+  "64": {
+    "predicted_flights_left": 22.1,
+    "top_reasons": [
+      {
+        "sensor": "sensor_2",
+        "effect_flights": -8.2
+      },
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -7.5
+      },
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -6.9
+      }
+    ]
+  },
+  "65": {
+    "predicted_flights_left": 124.0,
+    "top_reasons": [
+      {
+        "sensor": "sensor_3",
+        "effect_flights": -0.7
+      },
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -0.5
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": 0.1
+      }
+    ]
+  },
+  "66": {
+    "predicted_flights_left": 21.1,
+    "top_reasons": [
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -16.1
+      },
+      {
+        "sensor": "sensor_2",
+        "effect_flights": -10.3
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": -8.3
+      }
+    ]
+  },
+  "67": {
+    "predicted_flights_left": 119.8,
+    "top_reasons": [
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -2.1
+      },
+      {
+        "sensor": "sensor_3",
+        "effect_flights": 0.5
+      },
+      {
+        "sensor": "sensor_21",
+        "effect_flights": 0.5
+      }
+    ]
+  },
+  "68": {
+    "predicted_flights_left": 8.4,
+    "top_reasons": [
+      {
+        "sensor": "sensor_2",
+        "effect_flights": -9.0
+      },
+      {
+        "sensor": "sensor_12",
+        "effect_flights": -7.2
+      },
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -7.0
+      }
+    ]
+  },
+  "69": {
+    "predicted_flights_left": 117.1,
+    "top_reasons": [
+      {
+        "sensor": "sensor_21",
+        "effect_flights": -4.2
+      },
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -1.1
+      },
+      {
+        "sensor": "sensor_12",
+        "effect_flights": 1.3
+      }
+    ]
+  },
+  "70": {
+    "predicted_flights_left": 91.2,
+    "top_reasons": [
+      {
+        "sensor": "sensor_15",
+        "effect_flights": -3.7
+      },
+      {
+        "sensor": "sensor_20",
+        "effect_flights": -3.4
+      },
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -2.2
+      }
+    ]
+  },
+  "71": {
+    "predicted_flights_left": 111.1,
+    "top_reasons": [
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -0.1
+      },
+      {
+        "sensor": "sensor_3",
+        "effect_flights": 0.3
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": 0.6
+      }
+    ]
+  },
+  "72": {
+    "predicted_flights_left": 64.9,
+    "top_reasons": [
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -4.9
+      },
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -3.8
+      },
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -3.3
+      }
+    ]
+  },
+  "73": {
+    "predicted_flights_left": 108.0,
+    "top_reasons": [
+      {
+        "sensor": "sensor_21",
+        "effect_flights": -2.9
+      },
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -0.4
+      },
+      {
+        "sensor": "sensor_3",
+        "effect_flights": 0.6
+      }
+    ]
+  },
+  "74": {
+    "predicted_flights_left": 113.1,
+    "top_reasons": [
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -1.9
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": -1.0
+      },
+      {
+        "sensor": "sensor_20",
+        "effect_flights": -0.6
+      }
+    ]
+  },
+  "75": {
+    "predicted_flights_left": 104.8,
+    "top_reasons": [
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -1.9
+      },
+      {
+        "sensor": "sensor_3",
+        "effect_flights": -1.1
+      },
+      {
+        "sensor": "sensor_15",
+        "effect_flights": -0.0
+      }
+    ]
+  },
+  "76": {
+    "predicted_flights_left": 8.2,
+    "top_reasons": [
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -11.1
+      },
+      {
+        "sensor": "sensor_4",
+        "effect_flights": -8.8
+      },
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -8.7
+      }
+    ]
+  },
+  "77": {
+    "predicted_flights_left": 33.1,
+    "top_reasons": [
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -8.8
+      },
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -8.1
+      },
+      {
+        "sensor": "sensor_4",
+        "effect_flights": -7.8
+      }
+    ]
+  },
+  "78": {
+    "predicted_flights_left": 125.0,
+    "top_reasons": [
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -0.7
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": -0.7
+      },
+      {
+        "sensor": "sensor_3",
+        "effect_flights": 0.4
+      }
+    ]
+  },
+  "79": {
+    "predicted_flights_left": 99.8,
+    "top_reasons": [
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -3.1
+      },
+      {
+        "sensor": "sensor_12",
+        "effect_flights": -2.0
+      },
+      {
+        "sensor": "sensor_20",
+        "effect_flights": -1.6
+      }
+    ]
+  },
+  "80": {
+    "predicted_flights_left": 101.5,
+    "top_reasons": [
+      {
+        "sensor": "sensor_15",
+        "effect_flights": -2.2
+      },
+      {
+        "sensor": "sensor_20",
+        "effect_flights": -2.0
+      },
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -1.8
+      }
+    ]
+  },
+  "81": {
+    "predicted_flights_left": 6.4,
+    "top_reasons": [
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -8.8
+      },
+      {
+        "sensor": "sensor_12",
+        "effect_flights": -8.2
+      },
+      {
+        "sensor": "sensor_2",
+        "effect_flights": -8.2
+      }
+    ]
+  },
+  "82": {
+    "predicted_flights_left": 10.6,
+    "top_reasons": [
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -11.7
+      },
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -9.9
+      },
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -9.4
+      }
+    ]
+  },
+  "83": {
+    "predicted_flights_left": 125.0,
+    "top_reasons": [
+      {
+        "sensor": "sensor_3",
+        "effect_flights": -0.3
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": 0.3
+      },
+      {
+        "sensor": "sensor_17",
+        "effect_flights": 0.6
+      }
+    ]
+  },
+  "84": {
+    "predicted_flights_left": 79.6,
+    "top_reasons": [
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -7.0
+      },
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -5.8
+      },
+      {
+        "sensor": "sensor_15",
+        "effect_flights": -2.7
+      }
+    ]
+  },
+  "85": {
+    "predicted_flights_left": 125.0,
+    "top_reasons": [
+      {
+        "sensor": "sensor_21",
+        "effect_flights": -0.2
+      },
+      {
+        "sensor": "sensor_3",
+        "effect_flights": 0.4
+      },
+      {
+        "sensor": "sensor_17",
+        "effect_flights": 1.7
+      }
+    ]
+  },
+  "86": {
+    "predicted_flights_left": 118.8,
+    "top_reasons": [
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -1.8
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": 0.6
+      },
+      {
+        "sensor": "sensor_21",
+        "effect_flights": 1.0
+      }
+    ]
+  },
+  "87": {
+    "predicted_flights_left": 118.5,
+    "top_reasons": [
+      {
+        "sensor": "sensor_3",
+        "effect_flights": -0.5
+      },
+      {
+        "sensor": "sensor_15",
+        "effect_flights": 0.0
+      },
+      {
+        "sensor": "sensor_13",
+        "effect_flights": 0.0
+      }
+    ]
+  },
+  "88": {
+    "predicted_flights_left": 118.3,
+    "top_reasons": [
+      {
+        "sensor": "sensor_4",
+        "effect_flights": -0.6
+      },
+      {
+        "sensor": "sensor_17",
+        "effect_flights": -0.5
+      },
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -0.4
+      }
+    ]
+  },
+  "89": {
+    "predicted_flights_left": 116.5,
+    "top_reasons": [
+      {
+        "sensor": "sensor_17",
+        "effect_flights": -1.4
+      },
+      {
+        "sensor": "sensor_3",
+        "effect_flights": 0.4
+      },
+      {
+        "sensor": "sensor_2",
+        "effect_flights": 0.8
+      }
+    ]
+  },
+  "90": {
+    "predicted_flights_left": 31.7,
+    "top_reasons": [
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -11.9
+      },
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -6.4
+      },
+      {
+        "sensor": "sensor_4",
+        "effect_flights": -5.5
+      }
+    ]
+  },
+  "91": {
+    "predicted_flights_left": 23.3,
+    "top_reasons": [
+      {
+        "sensor": "sensor_2",
+        "effect_flights": -11.9
+      },
+      {
+        "sensor": "sensor_12",
+        "effect_flights": -11.7
+      },
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -8.3
+      }
+    ]
+  },
+  "92": {
+    "predicted_flights_left": 25.2,
+    "top_reasons": [
+      {
+        "sensor": "sensor_13",
+        "effect_flights": -8.5
+      },
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -8.2
+      },
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -7.9
+      }
+    ]
+  },
+  "93": {
+    "predicted_flights_left": 42.6,
+    "top_reasons": [
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -7.4
+      },
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -6.3
+      },
+      {
+        "sensor": "sensor_11",
+        "effect_flights": -5.5
+      }
+    ]
+  },
+  "94": {
+    "predicted_flights_left": 66.0,
+    "top_reasons": [
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -6.9
+      },
+      {
+        "sensor": "sensor_2",
+        "effect_flights": -4.7
+      },
+      {
+        "sensor": "sensor_8",
+        "effect_flights": -4.1
+      }
+    ]
+  },
+  "95": {
+    "predicted_flights_left": 106.8,
+    "top_reasons": [
+      {
+        "sensor": "sensor_3",
+        "effect_flights": -1.9
+      },
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -1.5
+      },
+      {
+        "sensor": "sensor_21",
+        "effect_flights": -0.9
+      }
+    ]
+  },
+  "96": {
+    "predicted_flights_left": 109.0,
+    "top_reasons": [
+      {
+        "sensor": "sensor_7",
+        "effect_flights": -2.5
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": -1.7
+      },
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -0.7
+      }
+    ]
+  },
+  "97": {
+    "predicted_flights_left": 88.4,
+    "top_reasons": [
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -4.5
+      },
+      {
+        "sensor": "sensor_15",
+        "effect_flights": -4.1
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": -2.6
+      }
+    ]
+  },
+  "98": {
+    "predicted_flights_left": 74.9,
+    "top_reasons": [
+      {
+        "sensor": "sensor_15",
+        "effect_flights": -6.0
+      },
+      {
+        "sensor": "sensor_17",
+        "effect_flights": -5.5
+      },
+      {
+        "sensor": "sensor_12",
+        "effect_flights": -2.2
+      }
+    ]
+  },
+  "99": {
+    "predicted_flights_left": 121.1,
+    "top_reasons": [
+      {
+        "sensor": "sensor_12",
+        "effect_flights": -2.8
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": -2.1
+      },
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -1.0
+      }
+    ]
+  },
+  "100": {
+    "predicted_flights_left": 16.6,
+    "top_reasons": [
+      {
+        "sensor": "sensor_9",
+        "effect_flights": -20.7
+      },
+      {
+        "sensor": "sensor_14",
+        "effect_flights": -11.6
+      },
+      {
+        "sensor": "sensor_2",
+        "effect_flights": -8.1
+      }
+    ]
+  }
+}
