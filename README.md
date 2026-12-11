@@ -7,6 +7,12 @@ estimate, and which engine part is wearing out. It turns that into a fleet servi
 All engines are **simulated** (NASA C-MAPSS and N-CMAPSS). Nothing here has been tested on real aircraft.
 
 <p align="center">
+  <img src="docs/engine_twin.png" width="100%">
+  <br><em>Live twin of test engine 34: 14 sensors on the engine, high-pressure compressor wear,
+  flights left, failure risk and status, replayed flight by flight.</em>
+</p>
+
+<p align="center">
   <img src="results/figures/06_model_comparison.png" width="49%">
   <img src="results/figures/10_fleet_status_donut.png" width="40%">
 </p>
@@ -22,6 +28,7 @@ All engines are **simulated** (NASA C-MAPSS and N-CMAPSS). Nothing here has been
 | 6 | `explain.py` | SHAP: which sensors push each prediction up or down |
 | 7 | `fleet_risk.py` | Failure risk per engine, red/amber/green status, cost of waiting k flights |
 | 8, 11 | `dashboard/` | Streamlit dashboard: fleet page and an engine picture coloured by part wear |
+| 15 | `dashboard/pages/0_Engine_twin.py` | Live twin: replays one engine flight by flight, with sensors on the engine drawing, flights left with a 90% range, failure risk and status |
 | 9 | `ncmapss_aggregate.py` | Shrinks N-CMAPSS (one row per second, ~14 GB) to one row per flight |
 | 10 | `part_health.py` | Predicts wear of fan, LPC, HPC, HPT and LPT from flight sensors |
 | 12 | `api/main.py` | FastAPI: fleet, engine details, live prediction, part wear |
@@ -107,6 +114,8 @@ At each test engine's last flight, the model names the most worn part correctly 
   - Averaging each flight into one row loses detail.
 - **Two separate models.** The life model (C-MAPSS FD001) and the part-wear model (N-CMAPSS) are
   trained on different datasets, so they are not one connected twin yet.
+- **Replay, not physics.** The twin replays recorded test flights through the trained models; it does
+  not simulate the engine's physics. Its compressor colour comes from the predicted flights left.
 - **One file skipped.** N-CMAPSS file DS08d is skipped because it is truncated in the Kaggle copy we used.
 
 ## Run it
