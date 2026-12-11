@@ -1,0 +1,14 @@
+{
+  "Random Forest": {
+    "rmse": 17.36,
+    "nasa_score": 906
+  },
+  "LSTM": {
+    "rmse": 13.43,
+    "nasa_score": 336
+  },
+  "TCN": {
+    "rmse": 15.83,
+    "nasa_score": 588
+  }
+}
