@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+joblib
+torch          # CPU build: uv pip install torch --index-url https://download.pytorch.org/whl/cpu
+shap
+streamlit
+plotly
+fastapi
+uvicorn
+pytest
+httpx

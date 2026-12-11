@@ -1,0 +1,28 @@
+{
+  "train_engines": 60,
+  "test_engines": 39,
+  "parts": {
+    "fan": {
+      "mae_average_guess": 0.262,
+      "mae_model": 0.194
+    },
+    "LPC": {
+      "mae_average_guess": 0.184,
+      "mae_model": 0.166
+    },
+    "HPC": {
+      "mae_average_guess": 0.207,
+      "mae_model": 0.15
+    },
+    "HPT": {
+      "mae_average_guess": 0.116,
+      "mae_model": 0.083
+    },
+    "LPT": {
+      "mae_average_guess": 0.197,
+      "mae_model": 0.142
+    }
+  },
+  "most_worn_part_hits": 18,
+  "most_worn_part_total": 39
+}

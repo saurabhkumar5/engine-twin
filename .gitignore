@@ -5,3 +5,4 @@ data/raw/
 models/
 .env
 .vscode/
+.pytest_cache/
