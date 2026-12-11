@@ -6,6 +6,11 @@ estimate, and which engine part is wearing out. It turns that into a fleet servi
 
 All engines are **simulated** (NASA C-MAPSS and N-CMAPSS). Nothing here has been tested on real aircraft.
 
+<p align="center">
+  <img src="results/figures/06_model_comparison.png" width="49%">
+  <img src="results/figures/10_fleet_status_donut.png" width="40%">
+</p>
+
 ## What it does
 
 | Step | Script | What it does |
@@ -33,14 +38,28 @@ All engines are **simulated** (NASA C-MAPSS and N-CMAPSS). Nothing here has been
 | TCN | 15.83 | 588 |
 | **LSTM** | **13.43** | **336** |
 
+<p align="center">
+  <img src="results/figures/04_rf_true_vs_pred.png" width="49%">
+  <img src="results/figures/07_lstm_ranges.png" width="49%">
+</p>
+
 - **Uncertainty:** the 90% range is ±24.4 flights. 93 of 100 test engines fall inside it, and so do
   all 33 engines that are close to failure.
 - **Explanations:** for engine 34 (predicted 6.3 flights left), sensor 11 lowers the estimate by
   14.0 flights, sensor 8 by 10.9 and sensor 13 by 10.5. Over the whole fleet the most important
   sensors are 11, 9, 2 and 4.
+
+<p align="center">
+  <img src="results/figures/08_shap_overall.png" width="49%">
+  <img src="results/figures/09_shap_engine_closest_to_failure.png" width="49%">
+</p>
 - **Fleet:** 8 red (service now), 23 amber (plan soon), 69 green. Engines to service first: 34, 81, 76, 68, 42.
   - Check against NASA's true answers: 7 of 100 engines would have failed before their "latest safe" service flight.
   - Predicted risk of failing within 10 flights: 5%, actual 7%. Within 30 flights: 23% predicted, 25% actual.
+
+<p align="center">
+  <img src="results/figures/11_what_if_risk.png" width="70%">
+</p>
 
 ### Part wear, N-CMAPSS
 
@@ -57,7 +76,22 @@ error in percentage points of wear.
 
 At each test engine's last flight, the model names the most worn part correctly on 18 of 39 engines.
 
-Figures 01-13 are in `results/figures/`.
+<p align="center">
+  <img src="results/figures/12_part_wear_error.png" width="60%">
+</p>
+<p align="center">
+  <img src="results/figures/13_part_wear_one_engine.png" width="100%">
+</p>
+
+### The data
+
+<p align="center">
+  <img src="results/figures/01_engine_lifetimes.png" width="49%">
+  <img src="results/figures/03_sensor_correlation.png" width="49%">
+</p>
+<p align="center">
+  <img src="results/figures/02_sensors_vs_rul.png" width="100%">
+</p>
 
 ## Honest limits
 
