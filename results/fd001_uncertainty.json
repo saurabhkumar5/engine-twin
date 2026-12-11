@@ -1,0 +1,7 @@
+{
+  "target_coverage": 0.9,
+  "range_half_width_flights": 24.4,
+  "coverage_all_test_engines": 0.93,
+  "coverage_engines_near_failure": 1.0,
+  "engines_near_failure": 33
+}
